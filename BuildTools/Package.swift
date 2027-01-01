@@ -6,6 +6,6 @@ import PackageDescription
 let package = Package(
   name: "BuildTools",
   dependencies: [
-    .package(url: "https://github.com/airbnb/swift", exact: "1.2.0")
+    .package(url: "https://github.com/airbnb/swift", exact: "1.3.0")
   ],
 )
