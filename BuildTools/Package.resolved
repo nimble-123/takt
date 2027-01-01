@@ -1,13 +1,13 @@
 {
-  "originHash" : "ee32cafbc594a0fcc1a0ec1a87f1c2660fb92ce3a8cd534ab6d1d01fa65aa50a",
+  "originHash" : "1acdeba26c50d622ff57bf5e47df748023fe1805fa93c3686615186bb920358d",
   "pins" : [
     {
       "identity" : "swift",
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/airbnb/swift",
       "state" : {
-        "revision" : "6c09dd57c2254b14bb48c15e209ed6e93058104f",
-        "version" : "1.2.0"
+        "revision" : "96045245af13e6c13d0579693b3d9c420cfa78fd",
+        "version" : "1.3.0"
       }
     },
     {
